@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teachers' Day Message Card</title>
+
+  <!-- External SDKs -->
+  <script src="/_sdk/element_sdk.js"></script>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="https://cdn.tailwindcss.com" type="text/javascript"></script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="binary-rain" id="binaryRain"></div>
+  
+  <main class="card-container">
+    <div class="card" id="messageCard">
+      <!-- Front Side -->
+      <div class="card-face card-front">
+        <div class="teacher-emoji">👨‍🏫</div>
+        <h1 class="front-title">Happy Teachers' Day!</h1>
+        <p class="front-subtitle">Celebrating Our Amazing Educator</p>
+        <div class="teacher-name" id="teacherNameDisplay">Dear Teacher</div>
+        <p class="flip-instruction">Click to open your special message ✨</p>
+
+        <div class="decorative-elements">
+          <div class="floating-binary">1</div>
+          <div class="floating-binary">0</div>
+          <div class="floating-binary">1</div>
+          <div class="floating-binary">0</div>
+          <div class="floating-binary">1</div>
+          <div class="floating-binary">0</div>
+          <div class="floating-binary">1</div>
+          <div class="floating-binary">0</div>
+          <div class="floating-binary">1</div>
+          <div class="floating-binary">0</div>
+        </div>
+      </div>
+
+      <!-- Back Side -->
+      <div class="card-face card-back">
+        <div class="subject-badge" id="subjectDisplay">Your Amazing Class</div>
+        <div class="message-content">
+          <p class="main-message" id="mainMessageDisplay">
+            Thank you for being such an inspiring teacher! Your dedication, patience, 
+            and wisdom have made a lasting impact on all of us. You don't just teach 
+            subjects; you teach us how to think, dream, and believe in ourselves.
+          </p>
+        </div>
+        <div class="signature">
+          With gratitude and respect,<br>
+          <strong id="studentNameDisplay">Your Student</strong>
+        </div>
+
+        <div class="decorative-elements">
+          <div class="floating-binary">1</div>
+          <div class="floating-binary">0</div>
+          <div class="floating-binary">1</div>
+          <div class="floating-binary">0</div>
+          <div class="floating-binary">1</div>
+          <div class="floating-binary">0</div>
+          <div class="floating-binary">1</div>
+          <div class="floating-binary">0</div>
+          <div class="floating-binary">1</div>
+          <div class="floating-binary">0</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Control Buttons -->
+  <div class="controls">
+    <button class="control-btn" onclick="flipCard()" title="Flip Card">🔄</button>
+    <button class="control-btn" onclick="downloadCard()" title="Save Card">💾</button>
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
